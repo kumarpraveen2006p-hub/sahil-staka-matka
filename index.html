@@ -1,145 +1,251 @@
 <!DOCTYPE html>
-<html lang="gu">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Join Telegram Channel</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prime Matka — Kalyan Day | Educational Number Pattern Analysis</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Cinzel / Orbitron accents -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            royalDark: '#0b051d',
+            royalPurple: '#1c0b45',
+            royalIndigo: '#140836',
+            goldLight: '#fde047',
+            goldMid: '#eab308',
+            goldDark: '#ca8a04',
+            neonGreen: '#6ee787',
+            telegramBlue: '#24A1DE',
+          },
+          boxShadow: {
+            goldGlow: '0 0 25px rgba(234, 179, 8, 0.25)',
+            greenGlow: '0 0 16px rgba(110, 231, 135, 0.55)',
+            tgGlow: '0 4px 20px rgba(36, 161, 222, 0.45)',
+          }
         }
-        body {
-            background-color: #16171a;
-            color: #ffffff;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            padding: 20px 16px;
-        }
-        .container {
-            width: 100%;
-            max-width: 420px;
-            text-align: center;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 24px;
-        }
-        .top-heading {
-            font-size: 16px;
-            font-weight: 500;
-            color: #f1f5f9;
-            line-height: 1.5;
-            padding: 0 8px;
-        }
-        .profile-circle {
-            width: 240px;
-            height: 240px;
-            border-radius: 50%;
-            overflow: hidden;
-            background-color: #26292e;
-            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
-            cursor: pointer;
-        }
-        .profile-circle img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            display: block;
-        }
-        .tg-btn {
-            display: block;
-            width: 100%;
-            background-color: #1a91d6;
-            color: #ffffff;
-            text-decoration: none;
-            font-size: 20px;
-            font-weight: 500;
-            padding: 15px 20px;
-            border-radius: 6px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
-            transition: background-color 0.2s ease, transform 0.15s ease;
-            cursor: pointer;
-            border: none;
-        }
-        .tg-btn:hover {
-            background-color: #157bb7;
-        }
-        .tg-btn:active {
-            transform: scale(0.98);
-        }
-        .red-box {
-            width: 100%;
-            background-color: #e60000;
-            color: #ffffff;
-            padding: 18px 14px;
-            border-radius: 4px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            font-size: 15.5px;
-            font-weight: 600;
-            line-height: 1.4;
-        }
-        .red-box div {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 6px;
-        }
-    </style>
+      }
+    };
+  </script>
 </head>
-<body>
+<body class="min-h-screen bg-[#090418] text-slate-100 font-sans antialiased selection:bg-amber-400 selection:text-slate-950 flex flex-col justify-between overflow-x-hidden">
 
-    <div class="container">
-        <!-- Top Gujarati Headline -->
-        <p class="top-heading">"પ્રોફેશનલ મહિલા સાથે મળી માણો, મને ટેલિગ્રામ કરો."</p>
+  <!-- Decorative Radial Background Glow -->
+  <div class="fixed inset-0 pointer-events-none -z-10 overflow-hidden">
+    <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[540px] h-[340px] bg-purple-700/25 blur-[110px] rounded-full"></div>
+    <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[480px] h-[260px] bg-indigo-800/25 blur-[100px] rounded-full"></div>
+  </div>
 
-        <!-- Circular Profile Image (Apni image ka URL ya file name niche src="" mein dalein) -->
-        <div class="profile-circle" onclick="openTelegram()">
-            <img src="profile.jpg" alt="Profile" onerror="this.src='https://via.placeholder.com/300x300/26292e/ffffff?text=Add+Photo'">
+  <!-- 1. Top Navigation Bar with Top-Right Telegram Button -->
+  <header class="sticky top-0 z-40 w-full bg-[#0d0624]/90 backdrop-blur-md border-b border-amber-400/25">
+    <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+      <!-- Brand Identity -->
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-gradient-to-br from-amber-300 via-yellow-500 to-amber-700 text-slate-950 font-black text-sm shadow">
+          ◆
+        </span>
+        <div>
+          <span class="block text-xs sm:text-sm font-extrabold tracking-wider uppercase bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-300 bg-clip-text text-transparent">
+            Prime Matka Study
+          </span>
+          <span class="block text-[10px] text-slate-400 leading-none">
+            Statistical Chart Lab
+          </span>
         </div>
+      </div>
 
-        <!-- First Telegram Button -->
-        <a href="https://t.me/+zvln78JOyypmZTI0" target="_blank" rel="noopener noreferrer" class="tg-btn tg-link">
-            Join Telegram channel
-        </a>
-
-        <!-- Red Highlight Box -->
-        <div class="red-box">
-            <div>🔥 પ્રીમિયમ સોશિયલ મીટઅપ કમ્યુનિટી</div>
-            <div>👱‍♀️ હાઈ પ્રોફાઈલ સભ્યો</div>
-            <div>🌎 તમામ મોટા શહેરોમાં ઉપલબ્ધ</div>
-            <div>✉️ જોડાવા માટે ટેલિગ્રામ પર મેસેજ કરો</div>
-        </div>
-
-        <!-- Second Telegram Button -->
-        <a href="https://t.me/+zvln78JOyypmZTI0" target="_blank" rel="noopener noreferrer" class="tg-btn tg-link">
-            Join Telegram channel
-        </a>
+      <!-- Prominent Top-Right Telegram Button -->
+      <a
+        href="https://t.me/+fFsNgaYzaL40Yzg9"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Join Telegram Channel"
+        class="inline-flex items-center gap-2 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-full bg-gradient-to-r from-[#2AABEE] to-[#229ED9] hover:from-[#38b6f8] hover:to-[#28a8e5] text-white font-bold text-xs sm:text-sm shadow-tgGlow transition-all duration-200 active:scale-95"
+      >
+        <!-- Telegram Paper-Plane SVG Icon -->
+        <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+        </svg>
+        <span>Join Telegram</span>
+      </a>
     </div>
+  </header>
 
-    <script>
-        // Yahan apna naya Telegram link paste karein — sabhi buttons apne aap update ho jayenge
-        const TELEGRAM_LINK = "https://t.me/+zvln78JOyypmZTI0";
+  <!-- Main Compact Landing Page Container -->
+  <main class="w-full max-w-xl mx-auto px-4 py-6 sm:py-8 space-y-6">
 
-        document.querySelectorAll('.tg-link').forEach(btn => {
-            btn.href = TELEGRAM_LINK;
-            btn.addEventListener('click', function(e) {
-                e.preventDefault();
-                window.location.href = TELEGRAM_LINK;
-            });
-        });
+    <!-- 2. Compact Hero Card & Chart Container -->
+    <section class="relative rounded-3xl bg-gradient-to-b from-[#230e54] via-[#150838] to-[#0d0524] border-2 border-amber-400/80 shadow-goldGlow p-4 sm:p-6 overflow-hidden">
+      <!-- Subtle Light Rays Accent -->
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(250,204,21,0.14),transparent_65%)] pointer-events-none"></div>
 
-        function openTelegram() {
-            window.location.href = TELEGRAM_LINK;
-        }
-    </script>
+      <!-- Top Educational Badge -->
+      <div class="relative flex justify-center mb-3">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-400/15 border border-amber-300/40 text-amber-200 text-[11px] sm:text-xs font-semibold tracking-wide">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          Educational &amp; Statistical Pattern Analysis
+        </span>
+      </div>
+
+      <!-- Hero Title & Subtitle -->
+      <div class="relative text-center space-y-1.5 mb-5">
+        <div class="flex items-center justify-center gap-2 text-amber-300 text-xs sm:text-sm font-extrabold tracking-[0.2em] uppercase">
+          <span class="h-[2px] w-6 sm:w-10 bg-gradient-to-r from-transparent to-amber-400"></span>
+          <span>PRIME MATKA</span>
+          <span class="text-sky-400 text-base">💎</span>
+          <span class="h-[2px] w-6 sm:w-10 bg-gradient-to-l from-transparent to-amber-400"></span>
+        </div>
+
+        <h1 class="text-2xl sm:text-4xl font-black italic tracking-tight uppercase text-[#fef9c3] drop-shadow-[0_2px_10px_rgba(0,0,0,0.75)]">
+          PRIME MATKA — KALYAN DAY
+        </h1>
+
+        <div class="flex items-center justify-center gap-2 pt-0.5">
+          <span class="h-[1.5px] w-8 bg-gradient-to-r from-transparent to-amber-400/80"></span>
+          <p class="text-xs sm:text-sm font-extrabold italic tracking-wider text-amber-100/95">
+            Sample Chart Study: 14-12-2026
+          </p>
+          <span class="h-[1.5px] w-8 bg-gradient-to-l from-transparent to-amber-400/80"></span>
+        </div>
+      </div>
+
+      <!-- Inner Chart Frame -->
+      <div class="relative rounded-2xl bg-[#0b051f]/90 border-2 border-amber-400/75 p-3.5 sm:p-5 space-y-4">
+
+        <!-- 3. OTC (Open-to-Close) Educational Digit Display -->
+        <div>
+          <div class="flex items-center justify-center gap-2.5 mb-3">
+            <span class="h-[2px] w-10 sm:w-14 bg-gradient-to-r from-transparent to-amber-400"></span>
+            <h2 class="text-lg sm:text-xl font-black italic tracking-widest uppercase bg-gradient-to-b from-amber-200 to-amber-500 bg-clip-text text-transparent">
+              OTC
+            </h2>
+            <span class="h-[2px] w-10 sm:w-14 bg-gradient-to-l from-transparent to-amber-400"></span>
+          </div>
+
+          <!-- 4 Digits Grid -->
+          <div class="grid grid-cols-4 gap-2.5 sm:gap-3.5 max-w-sm mx-auto">
+            <!-- Digit 6 (Highlighted in Bright Green) -->
+            <div class="aspect-square rounded-2xl bg-[#6ee787] border-2 border-[#a7f3d0] shadow-greenGlow flex items-center justify-center transition-transform duration-200 hover:scale-105">
+              <span class="text-2xl sm:text-3xl font-black italic text-slate-950">6</span>
+            </div>
+
+            <!-- Digit 7 -->
+            <div class="aspect-square rounded-2xl bg-[#10092b] border-2 border-amber-400/80 flex items-center justify-center transition-transform duration-200 hover:scale-105">
+              <span class="text-2xl sm:text-3xl font-black italic text-white">7</span>
+            </div>
+
+            <!-- Digit 3 -->
+            <div class="aspect-square rounded-2xl bg-[#10092b] border-2 border-amber-400/80 flex items-center justify-center transition-transform duration-200 hover:scale-105">
+              <span class="text-2xl sm:text-3xl font-black italic text-white">3</span>
+            </div>
+
+            <!-- Digit 4 -->
+            <div class="aspect-square rounded-2xl bg-[#10092b] border-2 border-amber-400/80 flex items-center justify-center transition-transform duration-200 hover:scale-105">
+              <span class="text-2xl sm:text-3xl font-black italic text-white">4</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Compact 6-Column x 4-Row Number Matrix Grid -->
+        <div class="rounded-xl border border-amber-400/70 overflow-hidden bg-[#0e0726]">
+          <div class="grid grid-cols-6 divide-x divide-y divide-amber-400/45 text-center">
+            <!-- Row 1: 65, 66, 62 (green highlight), 72, 78, 76 -->
+            <div class="py-2.5 sm:py-3 font-extrabold text-sm sm:text-base text-white">65</div>
+            <div class="py-2.5 sm:py-3 font-extrabold text-sm sm:text-base text-white">66</div>
+            <div class="py-2.5 sm:py-3 font-black text-sm sm:text-base bg-[#6ee787] text-slate-950 shadow-inner">62</div>
+            <div class="py-2.5 sm:py-3 font-extrabold text-sm sm:text-base text-white">72</div>
+            <div class="py-2.5 sm:py-3 font-extrabold text-sm sm:text-base text-white">78</div>
+            <div class="py-2.5 sm:py-3 font-extrabold text-sm sm:text-base text-white">76</div>
+
+            <!-- Row 2: 52, 56, 58, 42, 45, 48 -->
+            <div class="py-2.5 sm:py-3 font-extrabold text-sm sm:text-base text-white">52</div>
+            <div class="py-2.5 sm:py-3 font-extrabold text-sm sm:text-base text-white">56</div>
+            <div class="py-2.5 sm:py-3 font-extrabold text-sm sm:text-base text-white">58</div>
+            <div class="py-2.5 sm:py-3 font-extrabold text-sm sm:text-base text-white">42</div>
+            <div class="py-2.5 sm:py-3 font-extrabold text-sm sm:text-base text-white">45</div>
+            <div class="py-2.5 sm:py-3 font-extrabold text-sm sm:text-base text-white">48</div>
+
+            <!-- Row 3: 457, 368, 358 (green highlight), 890, 278, 250 -->
+            <div class="py-2.5 sm:py-3 font-extrabold text-xs sm:text-base text-white">457</div>
+            <div class="py-2.5 sm:py-3 font-extrabold text-xs sm:text-base text-white">368</div>
+            <div class="py-2.5 sm:py-3 font-black text-xs sm:text-base bg-[#6ee787] text-slate-950 shadow-inner">358</div>
+            <div class="py-2.5 sm:py-3 font-extrabold text-xs sm:text-base text-white">890</div>
+            <div class="py-2.5 sm:py-3 font-extrabold text-xs sm:text-base text-white">278</div>
+            <div class="py-2.5 sm:py-3 font-extrabold text-xs sm:text-base text-white">250</div>
+
+            <!-- Row 4: 122, 258, 230, 167, 130, 112 -->
+            <div class="py-2.5 sm:py-3 font-extrabold text-xs sm:text-base text-white">122</div>
+            <div class="py-2.5 sm:py-3 font-extrabold text-xs sm:text-base text-white">258</div>
+            <div class="py-2.5 sm:py-3 font-extrabold text-xs sm:text-base text-white">230</div>
+            <div class="py-2.5 sm:py-3 font-extrabold text-xs sm:text-base text-white">167</div>
+            <div class="py-2.5 sm:py-3 font-extrabold text-xs sm:text-base text-white">130</div>
+            <div class="py-2.5 sm:py-3 font-extrabold text-xs sm:text-base text-white">112</div>
+          </div>
+        </div>
+
+        <!-- Legend Indicator -->
+        <div class="flex flex-wrap items-center justify-center gap-4 pt-1 text-[11px] sm:text-xs text-slate-300">
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded bg-[#6ee787] inline-block"></span>
+            <span>Highlighted Reference Values (6, 62, 358)</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded border border-amber-400/80 bg-[#10092b] inline-block"></span>
+            <span>Historical Matrix Dataset</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Brief Educational Explanation & Centered Telegram CTA -->
+    <section class="rounded-2xl bg-[#12082e]/90 border border-amber-400/30 p-5 sm:p-6 space-y-4 text-center shadow-lg">
+      <div class="space-y-2">
+        <h2 class="text-base sm:text-lg font-bold text-amber-300">
+          Understanding Number Frequency &amp; Matrix Patterns
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+          Historical number charts organize single digits (OTC), two-digit pairs, and three-digit combinations into structured rows and columns. Students of probability and recreational mathematics study these grids to observe digit repetition, positional symmetry, and frequency distribution purely for statistical awareness and educational learning.
+        </p>
+      </div>
+
+      <!-- Centered Telegram CTA Button -->
+      <div class="pt-1">
+        <a
+          href="https://t.me/+fFsNgaYzaL40Yzg9"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2.5 w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-gradient-to-r from-[#2AABEE] via-[#229ED9] to-[#1d8ec4] hover:from-[#3bb8fa] hover:to-[#249fd8] text-white font-extrabold text-sm sm:text-base shadow-tgGlow transition-all duration-200 active:scale-95"
+        >
+          <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+          </svg>
+          <span>Join Official Telegram Channel</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 6. Compact Footer with Educational Disclaimer -->
+  <footer class="w-full border-t border-amber-400/20 bg-[#070312] py-4 px-4">
+    <div class="max-w-xl mx-auto text-center space-y-1.5">
+      <p class="text-[11px] sm:text-xs text-slate-400 leading-relaxed">
+        <strong class="text-amber-300/90">Educational Disclaimer:</strong> This page is strictly for educational, mathematical, and informational purposes only. We do not promote, facilitate, or encourage real-money wagering, gambling, or financial speculation of any kind.
+      </p>
+      <p class="text-[10px] text-slate-500">
+        &copy; 2026 Prime Matka Statistical Study Lab. All rights reserved.
+      </p>
+    </div>
+  </footer>
 
 </body>
 </html>
