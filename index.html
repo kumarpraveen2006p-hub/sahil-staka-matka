@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Telegram Channel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: #16171a;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px 16px;
+        }
+        .container {
+            width: 100%;
+            max-width: 420px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 24px;
+        }
+        .top-heading {
+            font-size: 16px;
+            font-weight: 500;
+            color: #f1f5f9;
+            line-height: 1.5;
+            padding: 0 8px;
+        }
+        .profile-circle {
+            width: 240px;
+            height: 240px;
+            border-radius: 50%;
+            overflow: hidden;
+            background-color: #26292e;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+            cursor: pointer;
+        }
+        .profile-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .tg-btn {
+            display: block;
+            width: 100%;
+            background-color: #1a91d6;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: 500;
+            padding: 15px 20px;
+            border-radius: 6px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+            transition: background-color 0.2s ease, transform 0.15s ease;
+            cursor: pointer;
+            border: none;
+        }
+        .tg-btn:hover {
+            background-color: #157bb7;
+        }
+        .tg-btn:active {
+            transform: scale(0.98);
+        }
+        .red-box {
+            width: 100%;
+            background-color: #e60000;
+            color: #ffffff;
+            padding: 18px 14px;
+            border-radius: 4px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            font-size: 15.5px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        .red-box div {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Top Gujarati Headline -->
+        <p class="top-heading">"પ્રોફેશનલ મહિલા સાથે મળી માણો, મને ટેલિગ્રામ કરો."</p>
+
+        <!-- Circular Profile Image (Apni image ka URL ya file name niche src="" mein dalein) -->
+        <div class="profile-circle" onclick="openTelegram()">
+            <img src="profile.jpg" alt="Profile" onerror="this.src='https://via.placeholder.com/300x300/26292e/ffffff?text=Add+Photo'">
+        </div>
+
+        <!-- First Telegram Button -->
+        <a href="https://t.me/+zvln78JOyypmZTI0" target="_blank" rel="noopener noreferrer" class="tg-btn tg-link">
+            Join Telegram channel
+        </a>
+
+        <!-- Red Highlight Box -->
+        <div class="red-box">
+            <div>🔥 પ્રીમિયમ સોશિયલ મીટઅપ કમ્યુનિટી</div>
+            <div>👱‍♀️ હાઈ પ્રોફાઈલ સભ્યો</div>
+            <div>🌎 તમામ મોટા શહેરોમાં ઉપલબ્ધ</div>
+            <div>✉️ જોડાવા માટે ટેલિગ્રામ પર મેસેજ કરો</div>
+        </div>
+
+        <!-- Second Telegram Button -->
+        <a href="https://t.me/+zvln78JOyypmZTI0" target="_blank" rel="noopener noreferrer" class="tg-btn tg-link">
+            Join Telegram channel
+        </a>
+    </div>
+
+    <script>
+        // Yahan apna naya Telegram link paste karein — sabhi buttons apne aap update ho jayenge
+        const TELEGRAM_LINK = "https://t.me/+zvln78JOyypmZTI0";
+
+        document.querySelectorAll('.tg-link').forEach(btn => {
+            btn.href = TELEGRAM_LINK;
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                window.location.href = TELEGRAM_LINK;
+            });
+        });
+
+        function openTelegram() {
+            window.location.href = TELEGRAM_LINK;
+        }
+    </script>
+
+</body>
+</html>
